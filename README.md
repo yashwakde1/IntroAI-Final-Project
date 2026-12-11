@@ -99,6 +99,3 @@ IntroAI-Final-Project/
 
 The six performance graphs are in `phase2/figures/`, and the saved Phase 2 evaluation results are in `phase2/results/`.
 
-## Limitations
-
-The dataset is small and imbalanced. Since the same validation set was checked multiple times during development, these results should be treated as exploratory rather than independent test results. Stacking and the neural network improved recall compared with the baselines but had lower accuracy and precision.
