@@ -15,7 +15,7 @@ The original course instructions are available in the `docs/` directory:
 
 - [Phase 1 Instructions](docs/Phase1_Instructions.md)
 - [Phase 1 FAQs](docs/Phase1_FAQs.md)
-- [CS5100 Phase 2 Instructions](docs/CS5100%20Phase%202%20Instructions.md)
+- [Phase 2 Instructions](docs/CS5100%20Phase%202%20Instructions.md)
 
 ## Dataset and Preprocessing
 
