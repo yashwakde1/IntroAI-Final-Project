@@ -1,0 +1,39 @@
+
+----- Neural Network Parameter Testing -----
+Architecture: (4,) | Alpha: 10.0 | CV F1: 0.5085
+Architecture: (4,) | Alpha: 30.0 | CV F1: 0.078
+Architecture: (4,) | Alpha: 100.0 | CV F1: 0.3972
+Architecture: (8,) | Alpha: 10.0 | CV F1: 0.507
+Architecture: (8,) | Alpha: 30.0 | CV F1: 0.2727
+Architecture: (8,) | Alpha: 100.0 | CV F1: 0.3972
+
+----- Best Configuration -----
+Best architecture: (4,)
+Best alpha: 10.0
+Best CV F1 Score: 0.5085
+
+----- Dataset Information -----
+Total samples: 395
+Training samples: 276
+Validation samples: 119
+
+----- Neural Network Architecture -----
+Input features: 56
+Hidden layers: (4,)
+Activation: tanh
+Optimizer: lbfgs
+Regularization: 10.0
+Class balancing: Enabled
+Training iterations: 36
+Final training loss: 0.6381
+
+----- Training Results -----
+Accuracy: 0.7246
+F1 Score: 0.6238
+
+----- Neural Network Results -----
+Accuracy: 0.6134
+Precision: 0.4364
+Recall: 0.6154
+F1 Score: 0.5106
+ROC-AUC: 0.6587

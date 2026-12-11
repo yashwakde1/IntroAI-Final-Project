@@ -1,0 +1,40 @@
+
+----- Feature Selection -----
+Original number of features: 56
+Selected number of features: 15
+
+Selected Features:
+numeric__age
+numeric__Medu
+numeric__Fedu
+numeric__failures
+numeric__famrel
+numeric__goout
+numeric__Dalc
+numeric__Walc
+numeric__health
+numeric__absences
+categorical__Fjob_services
+categorical__schoolsup_no
+categorical__schoolsup_yes
+categorical__higher_no
+categorical__higher_yes
+
+Dataset Information
+Total samples: 395
+Training samples: 276
+Validation samples: 119
+
+----- Gradient Boosting -----
+Accuracy: 0.7059
+Precision: 0.5769
+Recall: 0.3846
+F1 Score: 0.4615
+ROC-AUC: 0.6798
+
+----- Random Forest -----
+Accuracy: 0.7227
+Precision: 0.6
+Recall: 0.4615
+F1 Score: 0.5217
+ROC-AUC: 0.6671

@@ -1,0 +1,24 @@
+
+----- Stacking Ensemble -----
+Training fold: 1
+Training fold: 2
+Training fold: 3
+Training fold: 4
+Training fold: 5
+
+Dataset Information
+Total samples: 395
+Training samples: 276
+Validation samples: 119
+
+----- Stacking Results -----
+Accuracy: 0.6639
+Precision: 0.4898
+Recall: 0.6154
+F1 Score: 0.5455
+ROC-AUC: 0.6724
+
+Meta-classifier coefficients:
+Gradient Boosting: 0.6245
+Random Forest: 0.8941
+Logistic Regression: 1.2923

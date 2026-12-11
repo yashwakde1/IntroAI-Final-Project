@@ -1,0 +1,19 @@
+
+Dataset Information
+Total samples: 395
+Training samples: 276
+Validation samples: 119
+
+----- Gradient Boosting -----
+Accuracy: 0.6807
+Precision: 0.52
+Recall: 0.3333
+F1 Score: 0.4062
+ROC-AUC: 0.6747
+
+----- Random Forest -----
+Accuracy: 0.6975
+Precision: 0.5556
+Recall: 0.3846
+F1 Score: 0.4545
+ROC-AUC: 0.6433
